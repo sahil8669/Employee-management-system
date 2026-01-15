@@ -1,0 +1,74 @@
+# 🧑‍💼 Employee Management System (Python + SQLite)
+
+This is a simple yet powerful **console-based Employee Management System** developed using **Python** and **SQLite**. It enables basic employee operations such as adding, promoting, removing, and viewing employee records — all stored in a persistent local database (`emp.db`).
+
+This project is created as part of **Week 5 Learning & Development Assignment** and demonstrates your ability to combine:
+- **Database design**
+- **CRUD operations**
+- **Python scripting**
+- **Real-world application logic**
+
+---
+
+## 🔍 Project Objective
+
+The main goal of this project is to **simulate a real-world Employee Management application** using a local database. It gives you hands-on experience with:
+- Creating and managing tables
+- Performing operations using SQL queries
+- Building interactive menus in Python
+- Ensuring data persistence through SQLite
+
+---
+
+## ✅ Key Features
+
+| Feature          | Description                                                                 |
+|------------------|-----------------------------------------------------------------------------|
+| `Add Employee`   | Insert a new employee record with name, post, and salary                    |
+| `Remove Employee`| Delete an employee by ID                                                    |
+| `Promote`        | Update an employee’s salary (simulate a promotion)                          |
+| `Display`        | View a list of all employees in tabular format                              |
+| `Persistence`    | Data is stored in `emp.db` and retained even after the program exits        |
+
+---
+
+## 💼 Sample Data (Auto-inserted on First Run)
+
+| ID | Name   | Post              | Salary |
+|----|--------|-------------------|--------|
+| 1  | Sumit  | Manager           | 70000  |
+| 2  | Rahul  | Assistant Manager | 40000  |
+| 3  | Neha   | Receptionist      | 30000  |
+| 4  | Manish | Electrician       | 20000  |
+| 5  | Parul  | Accountant        | 50000  |
+
+---
+
+## 🛠 Technologies Used
+
+- **Python 3.x**
+- **SQLite3 (built-in with Python)** 
+- **VS Code / Terminal** – For editing and running
+
+---
+
+## 📦 Files Included
+
+| File Name              | Description                            |
+|------------------------|----------------------------------------|
+| `employee_management.py` | Main script implementing the system    |
+| `emp.db` (auto-created) | SQLite database storing all records    |
+| `README.md`             | Documentation and project guide        |
+
+---
+
+## ▶️ How to Run the Project
+
+### 🖥️ Setup Steps:
+1. Clone or download the folder:
+2. Open the folder in **Visual Studio Code** or any Python IDE.
+
+3. Make sure this file exists in the folder:
+   - `employee_management.py` ← Main program
+
+4. Open the terminal in VS Code:
